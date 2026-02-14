@@ -1,0 +1,5 @@
+Best Parameters:
+{'C': 1, 'gamma': 'scale', 'kernel': 'rbf'}
+
+Best CV Accuracy:
+0.9758241758241759

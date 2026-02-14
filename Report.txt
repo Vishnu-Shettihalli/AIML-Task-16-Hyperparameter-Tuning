@@ -1,0 +1,14 @@
+AI & ML Internship – Task 16
+Hyperparameter Tuning using GridSearchCV
+
+In this task, I learned how important hyperparameter tuning is in improving machine learning model performance. Initially, I trained a default SVM model and evaluated its performance using cross-validation and test accuracy. This gave me a baseline understanding of how the model performs without optimization.
+
+After that, I studied the meaning of hyperparameters like C and gamma in SVM. I understood that C controls regularization strength and gamma controls the influence of data points in the decision boundary. Instead of randomly trying values, I defined a structured parameter grid.
+
+Using GridSearchCV, I systematically tested multiple combinations of hyperparameters using 5-fold cross-validation. I understood that GridSearch trains multiple models internally and selects the best combination based on validation performance.
+
+One important concept I clearly understood in this task is why tuning should not be done on the test dataset. The test data must remain completely unseen to simulate real-world performance.
+
+After tuning, I compared the baseline and optimized model performance. I observed that the tuned model achieved better accuracy, proving that hyperparameter optimization improves model performance.
+
+Overall, this task helped me understand model optimization techniques, cross-validation, and the importance of structured experimentation in machine learning.

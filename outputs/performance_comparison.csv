@@ -1,0 +1,3 @@
+Model,Test Accuracy
+Default SVM,0.9824561403508771
+Tuned SVM (GridSearch),0.9824561403508771
